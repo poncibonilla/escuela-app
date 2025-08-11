@@ -1,0 +1,35 @@
+/* ProfesorAsignaturaFormFields.css */
+
+/* Contenedor del row */
+.asignacion-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Igualar ancho columnas y botón */
+.asignacion-row > * {
+  flex: 1;
+  min-width: 0; /* para evitar overflow */
+}
+
+/* Botón eliminar fijo de ancho */
+.asignacion-row .btn-eliminar {
+  flex: 0 0 40px;
+}
+
+/* Media Query para móviles */
+@media (max-width: 600px) {
+  .asignacion-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .asignacion-row > * {
+    flex: none;
+    width: 100% !important;
+  }
+  .asignacion-row .btn-eliminar {
+    width: 100% !important;
+    flex: none;
+  }
+}
